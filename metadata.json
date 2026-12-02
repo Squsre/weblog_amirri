@@ -1,0 +1,6 @@
+{
+  "name": "امیرحسین رحمتی | وبلاگ شخصی و نمونه‌کارها",
+  "description": "وبسایت شخصی، مقالات آموزشی و نمونه‌کارهای طراحی سایت، اپلیکیشن موبایل، سئو و دیجیتال مارکتینگ امیرحسین رحمتی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

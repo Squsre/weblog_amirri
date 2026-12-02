@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Vazirmatn", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-orange: #FD853A;
+  --color-brand-orange-hover: #EA6F22;
+  --color-brand-peach: #FEB273;
+  --color-obsidian: #171717;
+  --color-obsidian-soft: #242424;
+  --color-slate-surface: #F2F4F7;
+  --color-ink: #171717;
+  --color-ink-muted: #52525B;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FFFFFF;
+    color: #171717;
+    font-feature-settings: "ss01" on;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #FD853A;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle diagonal warm metallic sheen for dark sections matching the screenshot */
+.dark-surface-sheen {
+  background-color: #171717;
+  background-image:
+    radial-gradient(ellipse 55% 40% at 85% 0%, rgba(253, 133, 58, 0.16), transparent 65%),
+    radial-gradient(ellipse 45% 35% at 15% 100%, rgba(253, 133, 58, 0.10), transparent 65%),
+    repeating-linear-gradient(
+      -35deg,
+      rgba(255, 255, 255, 0.015) 0px,
+      rgba(255, 255, 255, 0.015) 2px,
+      transparent 2px,
+      transparent 28px
+    );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
